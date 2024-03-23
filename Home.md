@@ -1,0 +1,2 @@
+# What is UltraTCP?!
+### UltraTCP is a simple module for developers to avoid writing regular TCP sockets. by using UltraTCP you will have a webpage that indicates internal traffics & number of concurrent connections, you can save them in a DB or a file or even forward to another TCP server. Ultra TCP is developed using asynchronous I/O to avoid making multiple threads to handle concurrent connections.
