@@ -1,7 +1,7 @@
 UltraTCP has 2 main modules:<br />
 1. TCP server _tcpserver.py<br />
 2. Web application (Flask app) _app.py<br />
-these two run separately, however you can aggregate them using supervisord or even multiprocessing if you have a unix based platform.<br />
+these two run separately by multiprocessing library<br />
 the main configurations are defined in **configs.ini** the variables in this file are:<br />
 port (binding port)<br />
 bindaddress (binding address)<br />
