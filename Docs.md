@@ -13,3 +13,8 @@ queuelen (Max Length for queue on each connection_ not limited on memory and que
 onefile (create only one file on automatic file writing or flushing queue to file. if the value is no UltraTCP creates file for each chunk of data)<br />
 appaddress (web application address)<br />
 forwardto (destination for forward action)<br />
+
+Everything in UltraTCP is occurred in 3 steps:
+1. Accepting connection & start receiving data
+2. Deciding what to do with received data
+3. Execute action
